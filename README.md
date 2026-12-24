@@ -6,7 +6,21 @@ Built for Electric Wize, a fictional company that runs public charging stations 
 
 ## Status
 
-The classifier and its tests are built, and the tests run on every pull request: a failing test blocks the merge. Not built yet: the evaluation. Until the evaluation runs, we do not know how well it decides.
+All four stages are done. The tests run on every pull request, and a failing test blocks the merge. The evaluation reached the pass mark.
+
+## Scores
+
+Each complaint ran 3 times, and all 3 runs gave the same score. Model: Claude Haiku 5.5. The whole evaluation cost $0.015.
+
+| Step | Instructions | Complaints | Correct | Missed urgent | False alarms | Pass mark | Details |
+|---|---|---|---|---|---|---|---|
+| Before | [v1](instructions/v1.md), short | 20, practice set | 18 of 20 | 0 | 2 | reached | [Result](evals/results/2026-12-24-09-58-before-v1.md) |
+| After | [v2](instructions/v2.md), improved | 20, practice set | 19 of 20 | 0 | 1 | reached | [Result](evals/results/2026-12-24-10-02-after-v2.md) |
+| Final | v2, not changed | 10, never used before | 10 of 10 | 0 | 0 | reached | [Result](evals/results/2026-12-24-10-05-final-v2.md) |
+
+**Known mistake, left as it is:** a driver wrote "I was electrocuted when I saw the bill", a Hebrew figure of speech, and the model marks it urgent. It is a false alarm that costs a few minutes. Teaching the model to ignore that word could hide a real electric shock.
+
+**What the scores do not prove:** the sets are small, and the complaints are invented, not real. Before real use, the tool needs a check on real complaints.
 
 ## Where each stage is
 

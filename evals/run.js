@@ -42,10 +42,18 @@ const askModel = createModel({
     tokens.output += usage.output_tokens;
   },
 });
-const all = Array.from({ length: RUNS }, () => cases).flat();
-const answers = await runAll(all, AT_ONCE, (c) =>
-  classify(c.complaint, askModel, { onFailure: (error) => failures.push(error.message) }),
-);
+const all = Array.from({ length: RUNS }, (_, r) => cases.map((c) => ({ ...c, run: r + 1 }))).flat();
+const word = (urgent) => (urgent ? "urgent" : "not urgent").padEnd(10);
+let done = 0;
+const answers = await runAll(all, AT_ONCE, async (c) => {
+  const answer = await classify(c.complaint, askModel, { onFailure: (error) => failures.push(error.message) });
+  // One line per answer, so a person can follow the evaluation while it runs.
+  const [mistake] = findMistakes([c], [[answer]]);
+  const progress = String(++done).padStart(String(all.length).length);
+  console.log(`${progress}/${all.length}  run ${c.run}  ${c.id}  correct: ${word(c.urgent)}  model: ${word(answer.urgent)}  ${mistake ? `X ${mistake.kind}` : "OK"}`);
+  return answer;
+});
+console.log();
 
 if (tokens.output === 0) {
   console.error(`The model never answered, so there is no score to save. First cause: ${failures[0]}`);

@@ -35,7 +35,7 @@ If the tool still misses urgent complaints after the steps in the [SPEC, section
 
 ## Which stage is the business in?
 
-Our client kit describes three stages: firefighter (everything is urgent), builder (growing and adding order) and inspector (runs by systems and data). Assumed here: **builder**. Electric Wize has a working support team and a system for complaints, but sorting is still manual. Sorting complaints is a good first target at this stage: quick to build, does not change how the team is organised, easy to measure, and has one owner (the shift manager). With a real client this is scored with a questionnaire, not assumed.
+We place a business in one of three stages before choosing a tool: firefighter (everything is urgent), builder (growing and adding order) and inspector (runs by systems and data). Assumed here: **builder**. Electric Wize has a working support team and a system for complaints, but sorting is still manual. Sorting complaints is a good first target at this stage: quick to build, does not change how the team is organised, easy to measure, and has one owner (the shift manager). With a real client this is scored with a questionnaire, not assumed.
 
 ## Workflow or agent?
 

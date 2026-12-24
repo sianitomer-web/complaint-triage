@@ -20,7 +20,7 @@ Each complaint ran 3 times, and all 3 runs gave the same score. Model: Claude Ha
 
 **Known mistake, left as it is:** a driver wrote "I was electrocuted when I saw the bill", a Hebrew figure of speech, and the model marks it urgent. It is a false alarm that costs a few minutes. Teaching the model to ignore that word could hide a real electric shock.
 
-**What the scores do not prove:** the sets are small, and the complaints are invented, not real. Before real use, the tool needs a check on real complaints.
+**What the scores do not prove:** the sets are small, and the complaints are invented, not real. Some final complaints resemble practice ones, such as a hot handle and a hot plug, so 10 of 10 says little about new kinds of complaint. Before real use, the tool needs a check on real complaints.
 
 ## Where each stage is
 
@@ -45,6 +45,14 @@ The tests use a fake model, so they are free and need no key. To classify a real
 ```bash
 npm run classify -- "יש ריח שרוף מהעמדה"
 ```
+
+To see what an evaluation would cost, without sending anything:
+
+```bash
+npm run eval -- before v1
+```
+
+Adding `--yes` runs it with the real model.
 
 New here? Start with [SPEC.md](SPEC.md). It explains the company, the problem and the words we use.
 

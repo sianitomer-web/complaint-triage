@@ -14,6 +14,9 @@ const ANSWER = {
   additionalProperties: false,
 };
 
+// A complaint that contains our own tag could end the wrapper early.
+const withoutTag = (complaint) => complaint.replace(/<\s*\/?\s*complaint\s*>/gi, " ");
+
 export const loadInstructions = (version) =>
   readFileSync(new URL(`../instructions/${version}.md`, import.meta.url), "utf8");
 
@@ -30,7 +33,7 @@ export function createModel({
       max_tokens: 1024,
       system: instructions,
       // The complaint is information, so it never mixes with the instructions.
-      messages: [{ role: "user", content: `<complaint>\n${complaint}\n</complaint>` }],
+      messages: [{ role: "user", content: `<complaint>\n${withoutTag(complaint)}\n</complaint>` }],
       output_config: { effort: "low", format: { type: "json_schema", schema: ANSWER } },
     });
     onUsage(response.usage);

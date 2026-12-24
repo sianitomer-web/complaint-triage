@@ -42,7 +42,7 @@ It needs almost no computing power: the program sends text and waits for the ans
 | Complaint length | 2,000 characters | Not sent to the model. Result: urgent, "needs a human check" |
 | Waiting for the model | 20 seconds per try, up to 3 tries | Result: urgent, "needs a human check" |
 | Length of the model's answer | 1,024 tokens, including its thinking | A cut answer is not valid: urgent, "needs a human check" |
-| Cost of the whole evaluation | Estimate: under $0.10 for 150 complaint checks | Shown to Tomer before each run. Real cost: not checked yet |
+| Cost of the whole evaluation | Real cost: $0.015 for 150 complaint checks, about $0.0001 for one complaint | The expected cost is shown to Tomer before each run |
 | Monthly spend on the API account | Not set yet. Tomer sets it with the key | The API stops answering |
 
 ## 4. Decisions

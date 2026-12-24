@@ -1,13 +1,13 @@
 # Complaint Triage - Project State
 
-> **Last updated:** 2026-12-24 · Classifier, tests and automatic checks built.
+> **Last updated:** 2026-12-24 · All four planned tasks are built.
 > Current state only. Decisions: `Architecture.md`. Milestones: `docs/03-board.md`. Tasks: the project board.
 
 ## Resume Here
 
-- **Now:** the tests run on every pull request, and a failing test was seen blocking a merge (pull request 7)
-- **Next:** task 4, the evaluation: write 30 complaints with answers, Tomer approves them before any run
-- **Waiting on:** Tomer (merges the pull request of task 3)
+- **Now:** the evaluation reached the pass mark: 18 of 20 before, 19 of 20 after, 10 of 10 on the final set, and 0 missed urgent
+- **Next:** a last review of the build against the SPEC, then submit
+- **Waiting on:** Tomer (merges the pull request of task 4)
 
 ## Goal
 

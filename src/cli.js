@@ -3,7 +3,7 @@ import { classify } from "./classify.js";
 import { createModel, loadInstructions } from "./model.js";
 
 try {
-  const askModel = createModel({ instructions: loadInstructions("v1") });
+  const askModel = createModel({ instructions: loadInstructions("v2") });
   console.log(JSON.stringify(await classify(process.argv[2], askModel), null, 2));
 } catch (error) {
   console.error(`Error: ${error.message}`);

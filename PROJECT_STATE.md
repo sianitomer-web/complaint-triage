@@ -6,8 +6,8 @@
 ## Resume Here
 
 - **Now:** the documents were reviewed by a separate agent, corrected and approved
-- **Next:** finish task 2 with one real complaint, then task 3, automatic checks
-- **Waiting on:** Tomer (adds the API key to `.env`, then merges the pull request of task 2)
+- **Next:** task 3, automatic checks on pull requests
+- **Waiting on:** Tomer (merges the pull request of task 2)
 
 ## Goal
 

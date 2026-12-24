@@ -6,7 +6,7 @@ Built for Electric Wize, a fictional company that runs public charging stations 
 
 ## Status
 
-Documents only. The classifier, tests and evaluation are not built yet.
+The classifier and its tests are built. Not built yet: automatic checks on pull requests, and the evaluation. Until the evaluation runs, we do not know how well it decides.
 
 ## Where each stage is
 
@@ -16,6 +16,21 @@ Documents only. The classifier, tests and evaluation are not built yet.
 | **Place** | Where does each part run, and what are the limits? | [Architecture, sections 2 and 3](Architecture.md#2-where-each-part-runs) |
 | **Manage** | How does work move from a task to `main`? | [Practice](Practice.md) · [Milestones](docs/03-board.md) · [Project board](https://github.com/users/sianitomer-web/projects/6) · pull requests |
 | **Test** | How do we know it works? | `tests/` for the code · `evals/` for the model's judgment |
+
+## Try it
+
+Needs Node.js 22 or newer.
+
+```bash
+npm install
+npm test
+```
+
+The tests use a fake model, so they are free and need no key. To classify a real complaint, copy `.env.example` to `.env`, add a Claude API key, and run:
+
+```bash
+npm run classify -- "יש ריח שרוף מהעמדה"
+```
 
 New here? Start with [SPEC.md](SPEC.md). It explains the company, the problem and the words we use.
 

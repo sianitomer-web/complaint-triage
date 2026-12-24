@@ -55,7 +55,7 @@ flowchart LR
 
 The tool stops at the answer. In a real company, "urgent" would alert the shift manager and "not urgent" would stay in the queue.
 
-**Speed:** usually a few seconds per complaint, about a minute at most. Nobody is watching a screen, so there is no need for an instant answer.
+**Speed:** usually a few seconds per complaint, a little over a minute at most, when the model does not answer and the tool tries again. Nobody is watching a screen, so there is no need for an instant answer.
 
 ## 5. What counts as urgent
 

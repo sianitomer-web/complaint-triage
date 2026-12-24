@@ -6,7 +6,7 @@ Built for Electric Wize, a fictional company that runs public charging stations 
 
 ## Status
 
-The classifier and its tests are built. Not built yet: automatic checks on pull requests, and the evaluation. Until the evaluation runs, we do not know how well it decides.
+The classifier and its tests are built, and the tests run on every pull request: a failing test blocks the merge. Not built yet: the evaluation. Until the evaluation runs, we do not know how well it decides.
 
 ## Where each stage is
 

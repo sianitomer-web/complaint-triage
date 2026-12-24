@@ -1,13 +1,13 @@
 # Complaint Triage - Project State
 
-> **Last updated:** 2026-12-24 · Documents in `main`. Classifier and tests built.
+> **Last updated:** 2026-12-24 · Classifier, tests and automatic checks built.
 > Current state only. Decisions: `Architecture.md`. Milestones: `docs/03-board.md`. Tasks: the project board.
 
 ## Resume Here
 
-- **Now:** the documents were reviewed by a separate agent, corrected and approved
-- **Next:** task 3, automatic checks on pull requests
-- **Waiting on:** Tomer (merges the pull request of task 2)
+- **Now:** the tests run on every pull request, and a failing test was seen blocking a merge (pull request 7)
+- **Next:** task 4, the evaluation: write 30 complaints with answers, Tomer approves them before any run
+- **Waiting on:** Tomer (merges the pull request of task 3)
 
 ## Goal
 

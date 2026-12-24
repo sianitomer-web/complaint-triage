@@ -1,13 +1,14 @@
 # Complaint Triage - Project State
 
-> **Last updated:** 2026-12-24 · All four planned tasks are built.
+> **Last updated:** 2026-12-24 · Finished, except deployment.
 > Current state only. Decisions: `Architecture.md`. Milestones: `docs/03-board.md`. Tasks: the project board.
 
 ## Resume Here
 
 - **Now:** the evaluation reached the pass mark: 18 of 20 before, 19 of 20 after, 10 of 10 on the final set, and 0 missed urgent
-- **Next:** a last review of the build against the SPEC, then submit
-- **Waiting on:** Tomer (merges the pull request of task 4)
+- **Review:** a separate agent checked the build against the SPEC, and its findings were fixed
+- **Next:** deployment, which is the next stage and not part of this project
+- **Waiting on:** nobody
 
 ## Goal
 

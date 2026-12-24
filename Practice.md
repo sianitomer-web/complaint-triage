@@ -36,10 +36,12 @@
 
 ## Repo setup checklist
 
-- [ ] New public repo for this project only. First commit: README and `.gitignore`
-- [ ] `SPEC.md`, `Architecture.md`, `Practice.md`, `CLAUDE.md`, `PROJECT_STATE.md` in the root
-- [ ] `.env` is listed in `.gitignore`
-- [ ] Project board open with 4 tasks, set to public, and linked from the README
-- [ ] Repo and board open correctly in a browser that is not signed in
-- [ ] `main` is protected: changes only through a pull request, and from task 3 on only when the tests pass
-- [ ] Scan for keys before the first push
+Done for this repo on 2026-12-24.
+
+- [x] New public repo for this project only. First commit: README and `.gitignore`
+- [x] `SPEC.md`, `Architecture.md`, `Practice.md`, `CLAUDE.md`, `PROJECT_STATE.md` in the root
+- [x] `.env` is listed in `.gitignore`
+- [x] Project board open with 4 tasks, set to public, and linked from the README
+- [x] Repo and board open correctly in a browser that is not signed in
+- [x] `main` is protected: changes only through a pull request, and from task 3 on only when the tests pass
+- [x] Scan for keys before the first push

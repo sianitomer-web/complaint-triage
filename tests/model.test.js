@@ -33,3 +33,10 @@ for (const stop of ["max_tokens", "refusal", "schema_enforcement_failed"]) {
 test("the instructions file exists and is not empty", () => {
   assert.ok(loadInstructions("v1").length > 100);
 });
+
+test("the tokens of each answer are reported, so the evaluation can show the cost", async () => {
+  const seen = [];
+  const response = { ...reply('{"urgent":true,"reason":"סכנה"}'), usage: { input_tokens: 300, output_tokens: 40 } };
+  await createModel({ instructions: "x", client: fakeClient(response), onUsage: (usage) => seen.push(usage) })("טקסט");
+  assert.deepEqual(seen, [{ input_tokens: 300, output_tokens: 40 }]);
+});

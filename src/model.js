@@ -22,6 +22,7 @@ export function createModel({
   model = MODEL,
   // One try and two retries, 20 seconds each.
   client = new Anthropic({ timeout: 20_000, maxRetries: 2 }),
+  onUsage = () => {},
 }) {
   return async function askModel(complaint) {
     const response = await client.messages.create({
@@ -32,6 +33,7 @@ export function createModel({
       messages: [{ role: "user", content: `<complaint>\n${complaint}\n</complaint>` }],
       output_config: { effort: "low", format: { type: "json_schema", schema: ANSWER } },
     });
+    onUsage(response.usage);
     // Any other ending means the answer was cut, refused or broken.
     if (response.stop_reason !== "end_turn") throw new Error(`no full answer (${response.stop_reason})`);
     return JSON.parse(response.content.find((block) => block.type === "text").text);

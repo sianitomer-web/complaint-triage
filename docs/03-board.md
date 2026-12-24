@@ -8,9 +8,9 @@
 
 | # | Milestone | Done when | Status |
 |---|---|---|---|
-| 1 | Documents | All documents are approved and reached `main` through a pull request | in progress |
-| 2 | Classifier with its tests | One complaint goes in, a valid answer comes out, and the tests pass | not started |
-| 3 | Automatic checks on pull requests | The tests run by themselves on every pull request, and a failing test was seen blocking a merge | not started |
+| 1 | Documents | All documents are approved and reached `main` through a pull request | done |
+| 2 | Classifier with its tests | One complaint goes in, a valid answer comes out, and the tests pass | done |
+| 3 | Automatic checks on pull requests | The tests run by themselves on every pull request, and a failing test was seen blocking a merge | done |
 | 4 | Evaluation | Three scores are saved (before, after, final), with every mistake listed | not started |
 
 This project is small, so each milestone is one planned task on the board. Bugs found on the way are extra tasks.
